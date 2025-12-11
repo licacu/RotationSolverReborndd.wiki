@@ -1,1 +1,1 @@
-Welcome to the RotationSolverReborndd wiki!
+# Welcome to the RSR Wiki!
